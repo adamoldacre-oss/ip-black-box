@@ -1,0 +1,47 @@
+{
+  "": {
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/primary.swiftdeps"
+  },
+  "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/ContentView.swift": {
+    "dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/ContentView.d",
+    "object": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/ContentView.swift.o",
+    "swiftmodule": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/ContentView~partial.swiftmodule",
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/ContentView.swiftdeps",
+    "diagnostics": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/ContentView.dia"
+  },
+  "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/IPBlackBoxApp.swift": {
+    "dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/IPBlackBoxApp.d",
+    "object": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/IPBlackBoxApp.swift.o",
+    "swiftmodule": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/IPBlackBoxApp~partial.swiftmodule",
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/IPBlackBoxApp.swiftdeps",
+    "diagnostics": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/IPBlackBoxApp.dia"
+  },
+  "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkPreset.swift": {
+    "dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkPreset.d",
+    "object": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkPreset.swift.o",
+    "swiftmodule": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkPreset~partial.swiftmodule",
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkPreset.swiftdeps",
+    "diagnostics": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkPreset.dia"
+  },
+  "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkService.swift": {
+    "dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkService.d",
+    "object": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkService.swift.o",
+    "swiftmodule": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkService~partial.swiftmodule",
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkService.swiftdeps",
+    "diagnostics": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/NetworkService.dia"
+  },
+  "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetEditView.swift": {
+    "dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetEditView.d",
+    "object": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetEditView.swift.o",
+    "swiftmodule": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetEditView~partial.swiftmodule",
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetEditView.swiftdeps",
+    "diagnostics": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetEditView.dia"
+  },
+  "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetStore.swift": {
+    "dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetStore.d",
+    "object": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetStore.swift.o",
+    "swiftmodule": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetStore~partial.swiftmodule",
+    "swift-dependencies": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetStore.swiftdeps",
+    "diagnostics": "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/debug/IPBlackBox.build/PresetStore.dia"
+  }
+}

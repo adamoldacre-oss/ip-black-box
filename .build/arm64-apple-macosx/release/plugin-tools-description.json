@@ -1,0 +1,314 @@
+{
+  "builtTestProducts" : [
+
+  ],
+  "copyCommands" : {
+
+  },
+  "explicitTargetDependencyImportCheckingMode" : {
+    "none" : {
+
+    }
+  },
+  "generatedSourceTargetSet" : [
+
+  ],
+  "pluginDescriptions" : [
+
+  ],
+  "swiftCommands" : {
+    "C.IPBlackBox-arm64-apple-macosx-release.module" : {
+      "executable" : "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "fileList" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/sources",
+      "importPath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/Modules",
+      "inputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/IPBlackBoxApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkPreset.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetEditView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetStore.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/sources"
+        }
+      ],
+      "isLibrary" : false,
+      "moduleName" : "IPBlackBox",
+      "moduleOutputPath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/Modules/IPBlackBox.swiftmodule",
+      "objects" : [
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/ContentView.swift.o",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/IPBlackBoxApp.swift.o",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/NetworkPreset.swift.o",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/NetworkService.swift.o",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/PresetEditView.swift.o",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/PresetStore.swift.o"
+      ],
+      "otherArguments" : [
+        "-target",
+        "arm64-apple-macosx14.0",
+        "-whole-module-optimization",
+        "-num-threads",
+        "8",
+        "-serialize-diagnostics",
+        "-O",
+        "-j8",
+        "-DSWIFT_PACKAGE",
+        "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+        "-module-cache-path",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/ModuleCache",
+        "-parseable-output",
+        "-Xfrontend",
+        "-entry-point-function-name",
+        "-Xfrontend",
+        "IPBlackBox_main",
+        "-swift-version",
+        "5",
+        "-I",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-L",
+        "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+        "-plugin-path",
+        "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+        "-sdk",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-g",
+        "-Xcc",
+        "-isysroot",
+        "-Xcc",
+        "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+        "-Xcc",
+        "-fPIC",
+        "-Xcc",
+        "-g",
+        "-package-name",
+        "ip_black_box"
+      ],
+      "outputFileMapPath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/output-file-map.json",
+      "outputs" : [
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/IPBlackBoxApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/NetworkPreset.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/NetworkService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/PresetEditView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/PresetStore.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/Modules/IPBlackBox.swiftmodule"
+        }
+      ],
+      "prepareForIndexing" : false,
+      "sources" : [
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/ContentView.swift",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/IPBlackBoxApp.swift",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkPreset.swift",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkService.swift",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetEditView.swift",
+        "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetStore.swift"
+      ],
+      "tempsPath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build",
+      "wholeModuleOptimization" : true
+    }
+  },
+  "swiftFrontendCommands" : {
+
+  },
+  "swiftTargetScanArgs" : {
+    "IPBlackBox" : [
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc",
+      "-module-name",
+      "IPBlackBox",
+      "-package-name",
+      "ip_black_box",
+      "-c",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/ContentView.swift",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/IPBlackBoxApp.swift",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkPreset.swift",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkService.swift",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetEditView.swift",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetStore.swift",
+      "-I",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/Modules",
+      "-target",
+      "arm64-apple-macosx14.0",
+      "-whole-module-optimization",
+      "-num-threads",
+      "8",
+      "-serialize-diagnostics",
+      "-O",
+      "-j8",
+      "-DSWIFT_PACKAGE",
+      "-DSWIFT_MODULE_RESOURCE_BUNDLE_UNAVAILABLE",
+      "-module-cache-path",
+      "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/ModuleCache",
+      "-parseable-output",
+      "-Xfrontend",
+      "-entry-point-function-name",
+      "-Xfrontend",
+      "IPBlackBox_main",
+      "-swift-version",
+      "5",
+      "-I",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-L",
+      "/Library/Developer/CommandLineTools/Library/Developer/Frameworks",
+      "-plugin-path",
+      "/Library/Developer/CommandLineTools/usr/lib/swift/host/plugins/testing",
+      "-sdk",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-g",
+      "-Xcc",
+      "-isysroot",
+      "-Xcc",
+      "/Library/Developer/CommandLineTools/SDKs/MacOSX.sdk",
+      "-Xcc",
+      "-fPIC",
+      "-Xcc",
+      "-g",
+      "-package-name",
+      "ip_black_box",
+      "-driver-use-frontend-path",
+      "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+    ]
+  },
+  "targetDependencyMap" : {
+    "IPBlackBox" : [
+
+    ]
+  },
+  "testDiscoveryCommands" : {
+
+  },
+  "testEntryPointCommands" : {
+
+  },
+  "traitConfiguration" : {
+    "default" : {
+
+    }
+  },
+  "writeCommands" : {
+    "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/sources" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<sources-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/ContentView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/IPBlackBoxApp.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkPreset.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/NetworkService.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetEditView.swift"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/Sources/IPBlackBox/PresetStore.swift"
+        }
+      ],
+      "outputFilePath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/sources"
+    },
+    "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.product/Objects.LinkFileList" : {
+      "alwaysOutOfDate" : false,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<link-file-list>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/ContentView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/IPBlackBoxApp.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/NetworkPreset.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/NetworkService.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/PresetEditView.swift.o"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.build/PresetStore.swift.o"
+        }
+      ],
+      "outputFilePath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/IPBlackBox.product/Objects.LinkFileList"
+    },
+    "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt" : {
+      "alwaysOutOfDate" : true,
+      "inputs" : [
+        {
+          "kind" : "virtual",
+          "name" : "<swift-get-version>"
+        },
+        {
+          "kind" : "file",
+          "name" : "/Library/Developer/CommandLineTools/usr/bin/swiftc"
+        }
+      ],
+      "outputFilePath" : "/Users/adamoldacre/Documents/GitHub/ip-black-box/.build/arm64-apple-macosx/release/swift-version--1AB21518FC5DEDBE.txt"
+    }
+  }
+}
