@@ -39,11 +39,17 @@ cat > "${APP_BUNDLE}/Contents/Info.plist" << EOF
     <string>14.0</string>
     <key>NSHighResolutionCapcapable</key>
     <true/>
+    <key>CFBundleIconFile</key>
+    <string>AppIcon</string>
     <key>NSPrincipalClass</key>
     <string>NSApplication</string>
 </dict>
 </plist>
 EOF
+
+if [ -f "IPBlackBox.icns" ]; then
+    cp "IPBlackBox.icns" "${APP_BUNDLE}/Contents/Resources/AppIcon.icns"
+fi
 
 echo "Done. Launch with:"
 echo "  open ${APP_BUNDLE}"
