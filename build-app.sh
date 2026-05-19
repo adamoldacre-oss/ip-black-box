@@ -51,5 +51,8 @@ if [ -f "IPBlackBox.icns" ]; then
     cp "IPBlackBox.icns" "${APP_BUNDLE}/Contents/Resources/AppIcon.icns"
 fi
 
+echo "Signing ${APP_BUNDLE}..."
+codesign --sign - --force --deep "${APP_BUNDLE}"
+
 echo "Done. Launch with:"
 echo "  open ${APP_BUNDLE}"
