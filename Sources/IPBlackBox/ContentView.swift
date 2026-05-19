@@ -61,6 +61,8 @@ struct ContentView: View {
             ForEach(store.presets) { preset in
                 PresetRow(preset: preset) {
                     applyPreset(preset)
+                } onDHCP: {
+                    resetToDHCP(preset)
                 }
                 .contextMenu {
                     Button("Edit") { editingPreset = preset }
@@ -89,6 +91,20 @@ struct ContentView: View {
         .background(status.isSuccess ? Color.green.opacity(0.12) : Color.red.opacity(0.12))
     }
 
+    private func resetToDHCP(_ preset: NetworkPreset) {
+        let result = NetworkService.shared.resetToDHCP(interface: preset.interface)
+        switch result {
+        case .success:
+            applyStatus = ApplyStatus(message: "\(preset.interface) reset to DHCP.", isSuccess: true)
+        case .failure(let error):
+            applyStatus = ApplyStatus(message: error.localizedDescription, isSuccess: false)
+        }
+        let msg = applyStatus?.message
+        DispatchQueue.main.asyncAfter(deadline: .now() + 5) {
+            if applyStatus?.message == msg { applyStatus = nil }
+        }
+    }
+
     private func applyPreset(_ preset: NetworkPreset) {
         let result = NetworkService.shared.apply(preset)
         switch result {
@@ -107,6 +123,7 @@ struct ContentView: View {
 struct PresetRow: View {
     let preset: NetworkPreset
     let onApply: () -> Void
+    let onDHCP: () -> Void
 
     var body: some View {
         HStack(alignment: .center, spacing: 12) {
@@ -132,6 +149,11 @@ struct PresetRow: View {
                 }
             }
             Spacer()
+            Button("DHCP") { onDHCP() }
+                .buttonStyle(.bordered)
+                .controlSize(.regular)
+                .foregroundStyle(.secondary)
+                .help("Reset \(preset.interface) to automatic DHCP")
             Button("Apply") { onApply() }
                 .buttonStyle(.bordered)
                 .controlSize(.regular)

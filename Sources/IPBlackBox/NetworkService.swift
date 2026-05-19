@@ -18,6 +18,22 @@ final class NetworkService {
     }
 
     @discardableResult
+    func resetToDHCP(interface: String) -> Result<Void, Error> {
+        let iface = interface.replacingOccurrences(of: "'", with: "'\\''")
+        let cmd = "/usr/sbin/networksetup -setdhcp '\(iface)' && /usr/sbin/networksetup -setdnsservers '\(iface)' Empty"
+        let script = "do shell script \"\(cmd.replacingOccurrences(of: "\"", with: "\\\""))\" with administrator privileges"
+        var error: NSDictionary?
+        if let scriptObject = NSAppleScript(source: script) {
+            scriptObject.executeAndReturnError(&error)
+        }
+        if let err = error {
+            let message = err["NSAppleScriptErrorMessage"] as? String ?? "Unknown error"
+            return .failure(NSError(domain: "NetworkService", code: -1, userInfo: [NSLocalizedDescriptionKey: message]))
+        }
+        return .success(())
+    }
+
+    @discardableResult
     func apply(_ preset: NetworkPreset) -> Result<Void, Error> {
         var commands: [String] = []
 
